@@ -1,5 +1,13 @@
 # @opfs-vfs/react
 
+## 0.0.6
+
+### Patch Changes
+
+- Updated dependencies [b6299f2]
+  - @opfs-vfs/opfs-vfs@2.2.2
+  - @opfs-vfs/plugin-subscriptions@1.3.0
+
 ## 0.0.5
 
 ### Patch Changes
