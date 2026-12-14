@@ -55,6 +55,7 @@ interface BridgeFs {
   isFile(mode: number): boolean;
   isLink(mode: number): boolean;
   mkdir(path: string, mode?: number): BridgeNode;
+  mkdirTree(path: string): void;
   mount(filesystem: BridgeFilesystem, opts: unknown, root: string): BridgeNode;
   lookupPath(path: string, options: { follow: boolean }): { node: BridgeNode };
   createNode(parent: BridgeNode | null, name: string, mode: number, dev?: number): BridgeNode;
@@ -217,7 +218,7 @@ export class OpfsVfsPGliteAdapter extends BaseFilesystem {
           (mod: PostgresMod) => {
             const bridgeModule = mod as BridgeModule;
             const fsBridge = this.createPGliteFilesystemBridge(bridgeModule);
-            bridgeModule.FS.mkdir(PGLITE_DATA_DIR);
+            bridgeModule.FS.mkdirTree(PGLITE_DATA_DIR);
             bridgeModule.FS.mount(fsBridge, {}, PGLITE_DATA_DIR);
           },
         ],
