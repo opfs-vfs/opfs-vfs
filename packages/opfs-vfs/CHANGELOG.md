@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.1
+
+### Patch Changes
+
+- fd87943: Create missing parent directories before mounting the PGlite data directory. This fixes startup failures with ENOENT (errno 44) on PGlite 0.5.17.
+
 ## 2.2.0
 
 ### Minor Changes

@@ -1,5 +1,13 @@
 # @opfs-vfs/effect
 
+## 0.4.1
+
+### Patch Changes
+
+- Updated dependencies [fd87943]
+  - @opfs-vfs/opfs-vfs@2.2.1
+  - @opfs-vfs/plugin-subscriptions@1.3.0
+
 ## 0.4.0
 
 ### Minor Changes
