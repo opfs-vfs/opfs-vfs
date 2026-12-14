@@ -471,8 +471,8 @@ importers:
         specifier: 1.33.1-dev64.0
         version: 1.33.1-dev64.0
       '@electric-sql/pglite':
-        specifier: 0.5.17
-        version: 0.5.17
+        specifier: 0.5.4
+        version: 0.5.4(patch_hash=5b5fd088967e310c25ee501e39972183e90b633824193d3230e9e51ebba9dce7)
       '@types/node':
         specifier: 22.20.3
         version: 22.20.3
@@ -1150,9 +1150,6 @@ packages:
     peerDependenciesMeta:
       '@electric-sql/pglite':
         optional: true
-
-  '@electric-sql/pglite@0.5.17':
-    resolution: {integrity: sha512-8SvKjiUjaU+0O0dbxjOfN+jXz14TEqDWbwDkYOW1aQ11y/ph2JvFVI27ABBo5nfw+ZfSqy4hKCNlbnbB1TDE+g==}
 
   '@electric-sql/pglite@0.5.4':
     resolution: {integrity: sha512-yYZUyyXrHU7tPlCjwZQJ6hIG9DscdCCn7Uk0mYKwC1FeHX286AbcmFveMiRBEak8e9iPupjsoVImN3yJZVed2g==}
@@ -6771,8 +6768,6 @@ snapshots:
       - '@codemirror/state'
       - '@codemirror/theme-one-dark'
       - codemirror
-
-  '@electric-sql/pglite@0.5.17': {}
 
   '@electric-sql/pglite@0.5.4(patch_hash=5b5fd088967e310c25ee501e39972183e90b633824193d3230e9e51ebba9dce7)': {}
 

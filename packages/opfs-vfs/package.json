@@ -84,7 +84,7 @@
   },
   "devDependencies": {
     "@duckdb/duckdb-wasm": "1.33.1-dev64.0",
-    "@electric-sql/pglite": "0.5.17",
+    "@electric-sql/pglite": "0.5.4",
     "@types/node": "22.20.3",
     "@vitest/browser": "4.1.11",
     "@vitest/browser-playwright": "4.1.11",

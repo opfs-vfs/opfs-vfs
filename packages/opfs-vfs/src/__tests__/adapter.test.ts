@@ -549,6 +549,18 @@ interface WarmStartWorkerResult {
   warmRows: Array<{ id: number; value: string }>;
 }
 
+it('creates the mount tree when PGlite starts without /pglite', async () => {
+  const adapter = new OpfsVfsPGliteAdapter(makeStubVfs());
+  const { emscriptenOpts } = await adapter.init({} as never, {});
+  const FS = { mkdir: vi.fn(), mkdirTree: vi.fn(), mount: vi.fn() };
+
+  for (const hook of emscriptenOpts.preRun ?? []) hook({ FS } as never);
+
+  expect(FS.mkdirTree).toHaveBeenCalledWith('/pglite/data');
+  expect(FS.mkdirTree).toHaveBeenCalledBefore(FS.mount);
+  expect(FS.mount).toHaveBeenCalledWith(expect.anything(), {}, '/pglite/data');
+});
+
 describe('OpfsVfsPGliteAdapter in Worker', () => {
   it('should work with PGlite in a dedicated worker', async () => {
     const root = await navigator.storage.getDirectory();
